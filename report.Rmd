@@ -44,15 +44,14 @@ For the weight analysis, we used the measurement labeled as stabilization weight
 gtsummary::as_gt(readRDS("output/tables/table1_demographics.rds"))
 ```
 
-Table 1 shows that the two groups were alike in both age and sex.The median age was 16 months in the Modified group and 17 months in the Standard group, and this difference was not statistically significant (p = 0.8). The two groups also had a similar mix of girls and boys. In the Modified group, 48% of the children were female and 52% were male, while in the Standard group, 47% were female and 53% were male (p = 0.7). Because both p-values are well above 0.05, the differences between the groups are small enough to be explained by chance. This means the groups were closely matched in both age and sex.
-
+Table 1 compares age and sex between the two treatment groups. The median age was 16 months in the Modified F75 group and 17 months in the Standard F75 group, and this difference was not statistically significant (p = 0.8). The groups also had a similar mix of girls and boys, with about 48% female in the Modified group and 47% female in the Standard group (p = 0.7). Because the groups were so close in age and sex, it is easier to compare their outcomes fairly.
 ## Figure 1. Age Distribution by Treatment Group
 
 ```{r age-figure, fig.cap="Figure 1. Age distribution by treatment group"}
 knitr::include_graphics("output/figures/figure1_age_by_arm.png")
 ```
 
-Figure 1 displays the age distribution for each arm as a boxplot. The median age was 16 months in the Modified F75 arm and 17 months in the Standard F75 arm, and in both groups the middle half of participants fell between roughly 10 and 26 months of age. The distributions are right-skewed, meaning most children were young but a minority were considerably older. These older participants appear as outliers, extending to about 86 months in the Standard arm and about 101 months in the Modified arm. Despite these extreme values, the overall shape and spread of the two distributions are strikingly similar.
+Figure 1 shows the ages of the children in each treatment group. The median age was 16 months in the Modified F75 group and 17 months in the Standard F75 group. In both groups, most children were between 10 and 26 months old. A few children were much older, with the oldest being 151 months in the Modified group and 117 months in the Standard group. These older children appear as dots above the boxes. Overall, the age distributions of the two groups look very similar.
 
 # Weight Outcomes
 
