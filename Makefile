@@ -12,3 +12,6 @@ female:
 
 clean:
 	Rscript -e 'unlink(list.files("output", pattern="^report_.*[.]html$", full.names=TRUE))'
+
+install:
+	Rscript -e 'if (!requireNamespace("renv", quietly = TRUE)) install.packages("renv", repos = "https://cloud.r-project.org"); renv::restore(prompt = FALSE)'
