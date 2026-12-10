@@ -11,7 +11,7 @@ f75 <- f75 |>
   filter(!is.na(arm)) |>
   mutate(arm = ifelse(grepl("Modified", arm), "Modified F75", "Standard F75"))
 if (sex_group != "all") {
-  f75 <- f75 |> filter(sex == sex_group)
+  f75 <- f75 |> filter(tolower(sex) == sex_group)
 }
 
 # 2. Create output folders
@@ -22,7 +22,9 @@ dir.create("output/figures", recursive = TRUE, showWarnings = FALSE)
 table1 <- f75 |>
   select(arm, agemons, sex) |>
   tbl_summary(by = arm) |>
-  add_p()
+  add_p(
+    include = if (sex_group == "all") everything() else agemons
+  )
 
 saveRDS(table1, "output/tables/table1_demographics.rds")
 

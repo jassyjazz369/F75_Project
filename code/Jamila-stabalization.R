@@ -12,6 +12,12 @@ library(ggplot2)
 
 # 1. Load dataset
 f75 <- read_csv("data/f75_interim.csv")
+sex_group <- Sys.getenv("F75_SEX", "all")
+
+if (sex_group != "all") {
+  f75 <- f75 |>
+    filter(tolower(sex) == sex_group)
+}
 
 # 2. Prepare data
 f75 <- f75 %>%

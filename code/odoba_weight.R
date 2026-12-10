@@ -8,6 +8,12 @@ f75 <- read.csv(
 )
 
 library(tidyverse)
+sex_group <- Sys.getenv("F75_SEX", "all")
+
+if (sex_group != "all") {
+  f75 <- f75 |>
+    filter(tolower(sex) == sex_group)
+}
 
 # New dataset for weight analysis
 f75_weight <- f75 %>%
