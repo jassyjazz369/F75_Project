@@ -146,14 +146,16 @@ The project uses renv to maintain a consistent R package environment and Make to
 
 ## Report Reproducibility Testing
 
-We tested our report using three versions of the dataset:
+Report Reproducibility Testing
 
-The original dataset containing 513 observations.
+We tested the reproducibility of our report using three dataset sizes:
 
-A reduced dataset containing 410 observations.
+Original dataset: 513 observations
 
-An expanded dataset containing 533 observations.
+Reduced dataset: 410 observations
 
-For each dataset, we regenerated the tables and figures and built the reports using the make all, make male, and make female commands.
+Expanded dataset: 533 observations
 
-The original dataset was restored after testing.
+For each dataset, we generated reports using make all, make male, and make female. All nine reports compiled successfully.
+
+The original dataset containing 513 observations was restored after testing, and the original report outputs were regenerated.
