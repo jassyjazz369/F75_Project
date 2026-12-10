@@ -144,18 +144,3 @@ Jasmine reviews and merges approved contributions into the official main branch.
 
 The project uses renv to maintain a consistent R package environment and Make to simplify report generation. These tools allow users to restore the required packages, customize report configurations, and reproduce the team's analysis.
 
-## Report Reproducibility Testing
-
-Report Reproducibility Testing
-
-We tested the reproducibility of our report using three dataset sizes:
-
-Original dataset: 513 observations
-
-Reduced dataset: 410 observations
-
-Expanded dataset: 533 observations
-
-For each dataset, we generated reports using make all, make male, and make female. All nine reports compiled successfully.
-
-The original dataset containing 513 observations was restored after testing, and the original report outputs were regenerated.
